@@ -1,0 +1,6 @@
+{
+  "name": "مواقيت الصلاة — مدنين",
+  "description": "مواقيت الصلاة الرسمية لمدينة مدنين بالجمهورية التونسية مع مواعيد الشروق والغروب والجدول الأسبوعي والشهري.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
